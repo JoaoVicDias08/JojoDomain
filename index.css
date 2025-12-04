@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --font-title: "Cinzel Decorative", cursive;
+  --font-text: "Roboto Condensed", sans-serif;
+
+  --beige: #e8dcc2;
+  --dourado: #f2c94c;
+  --rosa: #FF4FA8;
+  --rosa-hover: #FF7BC1;
+  --roxo: #7A22C3;
+  --roxo-hover: #9A4ECF;
+  --azul: #2f4f9e;
+  --verde: #3FAF78;
+
+  --text-black: #0e0e10;
+  --text-white: #ffffff;
+
+  --card-dark: #1a1a20;
+}
